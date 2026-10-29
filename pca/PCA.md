@@ -20,17 +20,13 @@ plink2 --vcf ecorama360_nosing.vcf.gz --double-id --allow-extra-chr --set-missin
 
 plink2 --vcf ecorama360_nosing.vcf.gz --double-id --allow-extra-chr --set-missing-var-ids @:# \
 --extract pruned.prune.in --make-bed --pca --out pca_results
-
-#for chromosome 2
-bcftools view -r NC_065571.1 ecorama360_nosing.vcf.gz -Oz -o ecorama360_nosing_chr2.vcf.gz
-
-plink2 --vcf ecorama360_nosing_chr2.vcf.gz --double-id --allow-extra-chr --set-missing-var-ids @:# \
---pca --out pca_chr2
-
-plink2 --vcf ecorama360_nosing_chr2.vcf.gz --double-id --allow-extra-chr --set-missing-var-ids @:# \
---indep-pairwise 25kb 1 0.1 --out pruned2 
-
-plink2 --vcf ecorama360_nosing_chr2.vcf.gz  --double-id --allow-extra-chr --set-missing-var-ids @:# \
---extract pruned2.prune.in --make-bed --pca --out pca_chr2_pruned
 ```
+
+The pca produced two files: [eigenvalues](pca_results.eigenval) and [eigenvectors](pca_results.eigenvec)
+
+## Step 2 
+
+These were plotted with an R scrip. 
+
+<img width="6000" height="4200" alt="pca res" src="https://github.com/user-attachments/assets/86417b68-e71e-4636-a9ae-92a7ca77b393" />
 
