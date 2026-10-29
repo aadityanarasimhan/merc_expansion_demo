@@ -5,9 +5,7 @@
 #SBATCH --array=2-8
 #SBATCH --mem=8G			
 #SBATCH --cpus-per-task=1	
-#SBATCH --output=/work/FAC/FBM/DEE/jpannell/mercphyl/aaditya/demog/smc_altParams/logs/vcf2smc_%a.out
-
-cd /work/FAC/FBM/DEE/jpannell/mercphyl/aaditya/demog/smc_altParams
+#SBATCH --output=logs/vcf2smc_%a.out
 
 ml singularityce
 
