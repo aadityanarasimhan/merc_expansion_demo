@@ -21,7 +21,7 @@ echo $RAW_VCF
 
 # now generate the callability mask
 bcftools view "$RAW_VCF" -s "^huetii_annua" -Ou \
-| bcftools view --max-alleles 2 --exclude-types indels,mnps,other -e 'strlen(REF)>1 || INFO/INDEL=1' -Ou \
+| bcftools view -m2 -M2 -v snps -Ou \
 | bcftools view -T ^${REPEATS} -Ou \
 | bcftools filter -e 'QUAL < 30' -Ou \
 | bcftools filter -S . -e "FORMAT/GQ < 20" -Ou \
@@ -32,12 +32,13 @@ bcftools view "$RAW_VCF" -s "^huetii_annua" -Ou \
 | awk '{print $1"\t"($2-1)"\t"$2}' \
 | bedtools merge -i - \
 | bgzip > callable_mask_chrom${SLURM_ARRAY_TASK_ID}.bed.gz
-# these are the sites that are callable incl. ivariant
+# these are the sites that are callable, i.e. only biallelic SNPs
 
 tabix callable_mask_chrom${SLURM_ARRAY_TASK_ID}.bed.gz
 
 # chromosome lengths
-#cut -f1,2 ../../general_things/GCF_937616625.2_ddMerAnnu1.2_genomic.fna.fai > genome.txt
+cut -f1,2 ../../general_things/GCF_937616625.2_ddMerAnnu1.2_genomic.fna.fai > genome.txt
+
 # Subtract callable regions from the full genome to get uncallable regions
 bedtools complement -i callable_mask_chrom${SLURM_ARRAY_TASK_ID}.bed.gz \
 	-g genome.txt \
