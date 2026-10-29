@@ -36,4 +36,10 @@ plink2 --vcf "${out}.vcf.gz" --double-id --allow-extra-chr --max-alleles 2 --mak
 
 ## ADMIXTURE
 
-We first made input files for admixture analysis using a [shell script](01_make_admix_inputs.sh)
+We first made input files for admixture analysis using a [shell script](01_make_admix_inputs.sh), followed by running another [script](02_do_admix.sh) to run admixture for 15 replicates and K=1 through 8. For this, we ran each replicate per K separately in an array job. We used a metadata file containing information about populations along with their cluster assignments based on fineSTRUCTURE -- [metadata](metadata360_fs.csv).
+
+We then used two R scripts for [cross-validation](03_cv_admix.R), see [here](cv_error_plot.pdf) and [plotting](04_viz_admix.R) a [barplot](K5_barplot.pdf) and [pie map](K5_map.pdf) for the best K=5. 
+
+
+
+
