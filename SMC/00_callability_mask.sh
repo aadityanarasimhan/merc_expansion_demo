@@ -5,9 +5,7 @@
 #SBATCH --array=1-8
 #SBATCH --mem=2G			
 #SBATCH --cpus-per-task=1	
-#SBATCH --output=/work/FAC/FBM/DEE/jpannell/mercphyl/aaditya/demog/smc_altParams/logs/genmask_%a.out
-
-cd /work/FAC/FBM/DEE/jpannell/mercphyl/aaditya/demog/smc_altParams
+#SBATCH --output=logs/genmask_%a.out
 
 ml bcftools
 ml bedtools2
