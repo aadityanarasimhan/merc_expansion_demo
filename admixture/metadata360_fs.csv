@@ -1,0 +1,361 @@
+"","sample_name","sex","population","region","area","country","Latitude","Longitude","lat","lon","fs_lv5","fs_lv6","fs_lv7"
+"1","CH1_F1","female","CH1","Lausanne","core_North","Switzerland","46°32'01.3""N","6°32'04.7""E",46.533686,6.534629,4,5,6
+"2","CH1_F2","female","CH1","Lausanne","core_North","Switzerland","46°32'01.3""N","6°32'04.7""E",46.533686,6.534629,4,5,6
+"3","CH1_F3","female","CH1","Lausanne","core_North","Switzerland","46°32'01.3""N","6°32'04.7""E",46.533686,6.534629,4,5,6
+"4","CH1_F4","female","CH1","Lausanne","core_North","Switzerland","46°32'01.3""N","6°32'04.7""E",46.533686,6.534629,4,5,6
+"5","CH1_F5","female","CH1","Lausanne","core_North","Switzerland","46°32'01.3""N","6°32'04.7""E",46.533686,6.534629,4,5,6
+"6","CH1_M1","male","CH1","Lausanne","core_North","Switzerland","46°32'01.3""N","6°32'04.7""E",46.533686,6.534629,4,5,6
+"7","CH1_M2","male","CH1","Lausanne","core_North","Switzerland","46°32'01.3""N","6°32'04.7""E",46.533686,6.534629,4,5,6
+"8","CH1_M3","male","CH1","Lausanne","core_North","Switzerland","46°32'01.3""N","6°32'04.7""E",46.533686,6.534629,4,5,6
+"9","CH1_M4","male","CH1","Lausanne","core_North","Switzerland","46°32'01.3""N","6°32'04.7""E",46.533686,6.534629,4,5,6
+"10","CH1_M5","male","CH1","Lausanne","core_North","Switzerland","46°32'01.3""N","6°32'04.7""E",46.533686,6.534629,4,5,6
+"11","CH2_F1","female","CH2","Lausanne","core_North","Switzerland","46°26'24.4""N","6°16'21.3""E",46.440094,6.272572,4,5,6
+"12","CH2_F2","female","CH2","Lausanne","core_North","Switzerland","46°26'24.4""N","6°16'21.3""E",46.440094,6.272572,4,5,6
+"13","CH2_F3","female","CH2","Lausanne","core_North","Switzerland","46°26'24.4""N","6°16'21.3""E",46.440094,6.272572,4,5,6
+"14","CH2_F4","female","CH2","Lausanne","core_North","Switzerland","46°26'24.4""N","6°16'21.3""E",46.440094,6.272572,4,5,6
+"15","CH2_F5","female","CH2","Lausanne","core_North","Switzerland","46°26'24.4""N","6°16'21.3""E",46.440094,6.272572,4,5,6
+"16","CH2_M1","male","CH2","Lausanne","core_North","Switzerland","46°26'24.4""N","6°16'21.3""E",46.440094,6.272572,4,5,6
+"17","CH2_M2","male","CH2","Lausanne","core_North","Switzerland","46°26'24.4""N","6°16'21.3""E",46.440094,6.272572,4,5,6
+"18","CH2_M3","male","CH2","Lausanne","core_North","Switzerland","46°26'24.4""N","6°16'21.3""E",46.440094,6.272572,4,5,6
+"19","CH2_M4","male","CH2","Lausanne","core_North","Switzerland","46°26'24.4""N","6°16'21.3""E",46.440094,6.272572,4,5,6
+"20","CH2_M5","male","CH2","Lausanne","core_North","Switzerland","46°26'24.4""N","6°16'21.3""E",46.440094,6.272572,4,5,6
+"21","CH3_F1","female","CH3","Lausanne","core_North","Switzerland","46°30'44.5""N","6°38'20.8""E",46.512358,6.639096,4,5,6
+"22","CH3_F2","female","CH3","Lausanne","core_North","Switzerland","46°30'44.5""N","6°38'20.8""E",46.512358,6.639096,4,5,6
+"23","CH3_F3","female","CH3","Lausanne","core_North","Switzerland","46°30'44.5""N","6°38'20.8""E",46.512358,6.639096,4,5,6
+"24","CH3_F4","female","CH3","Lausanne","core_North","Switzerland","46°30'44.5""N","6°38'20.8""E",46.512358,6.639096,4,5,6
+"25","CH3_F5","female","CH3","Lausanne","core_North","Switzerland","46°30'44.5""N","6°38'20.8""E",46.512358,6.639096,4,5,6
+"26","CH3_M1","male","CH3","Lausanne","core_North","Switzerland","46°30'44.5""N","6°38'20.8""E",46.512358,6.639096,4,5,6
+"27","CH3_M2","male","CH3","Lausanne","core_North","Switzerland","46°30'44.5""N","6°38'20.8""E",46.512358,6.639096,4,5,6
+"28","CH3_M3","male","CH3","Lausanne","core_North","Switzerland","46°30'44.5""N","6°38'20.8""E",46.512358,6.639096,4,5,6
+"29","CH3_M4","male","CH3","Lausanne","core_North","Switzerland","46°30'44.5""N","6°38'20.8""E",46.512358,6.639096,4,5,6
+"30","CH3_M5","male","CH3","Lausanne","core_North","Switzerland","46°30'44.5""N","6°38'20.8""E",46.512358,6.639096,4,5,6
+"31","CZ1_F1","female","CZ1","Prague","core_North","Czech Republic","48°51'31.172""N","16°14'34.016""E",48.858659,16.242782,2,2,3
+"32","CZ1_F2","female","CZ1","Prague","core_North","Czech Republic","48°51'31.172""N","16°14'34.016""E",48.858659,16.242782,2,2,3
+"33","CZ1_F3","female","CZ1","Prague","core_North","Czech Republic","48°51'31.172""N","16°14'34.016""E",48.858659,16.242782,2,2,3
+"34","CZ1_F4","female","CZ1","Prague","core_North","Czech Republic","48°51'31.172""N","16°14'34.016""E",48.858659,16.242782,2,2,3
+"35","CZ1_F5","female","CZ1","Prague","core_North","Czech Republic","48°51'31.172""N","16°14'34.016""E",48.858659,16.242782,2,2,3
+"36","CZ1_M1","male","CZ1","Prague","core_North","Czech Republic","48°51'31.172""N","16°14'34.016""E",48.858659,16.242782,2,2,3
+"37","CZ1_M2","male","CZ1","Prague","core_North","Czech Republic","48°51'31.172""N","16°14'34.016""E",48.858659,16.242782,2,2,3
+"38","CZ1_M3","male","CZ1","Prague","core_North","Czech Republic","48°51'31.172""N","16°14'34.016""E",48.858659,16.242782,2,2,3
+"39","CZ1_M4","male","CZ1","Prague","core_North","Czech Republic","48°51'31.172""N","16°14'34.016""E",48.858659,16.242782,2,2,3
+"40","CZ1_M5","male","CZ1","Prague","core_North","Czech Republic","48°51'31.172""N","16°14'34.016""E",48.858659,16.242782,2,2,3
+"41","CZ2_F1","female","CZ2","Prague","core_North","Czech Republic","50°06'08.7""N","14°31'12.7""E",50.102417,14.520194,2,2,3
+"42","CZ2_F2","female","CZ2","Prague","core_North","Czech Republic","50°06'08.7""N","14°31'12.7""E",50.102417,14.520194,2,2,3
+"43","CZ2_F3","female","CZ2","Prague","core_North","Czech Republic","50°06'08.7""N","14°31'12.7""E",50.102417,14.520194,2,2,3
+"44","CZ2_F4","female","CZ2","Prague","core_North","Czech Republic","50°06'08.7""N","14°31'12.7""E",50.102417,14.520194,2,2,3
+"45","CZ2_F5","female","CZ2","Prague","core_North","Czech Republic","50°06'08.7""N","14°31'12.7""E",50.102417,14.520194,2,2,3
+"46","CZ2_M1","male","CZ2","Prague","core_North","Czech Republic","50°06'08.7""N","14°31'12.7""E",50.102417,14.520194,2,2,3
+"47","CZ2_M2","male","CZ2","Prague","core_North","Czech Republic","50°06'08.7""N","14°31'12.7""E",50.102417,14.520194,2,2,3
+"48","CZ2_M3","male","CZ2","Prague","core_North","Czech Republic","50°06'08.7""N","14°31'12.7""E",50.102417,14.520194,2,2,3
+"49","CZ2_M4","male","CZ2","Prague","core_North","Czech Republic","50°06'08.7""N","14°31'12.7""E",50.102417,14.520194,2,2,3
+"50","CZ2_M5","male","CZ2","Prague","core_North","Czech Republic","50°06'08.7""N","14°31'12.7""E",50.102417,14.520194,2,2,3
+"51","CZ3_F1","female","CZ3","Prague","core_North","Czech Republic","50°03'37.2""N ","14°24'23.9""E",50.060333,14.406639,2,2,3
+"52","CZ3_F2","female","CZ3","Prague","core_North","Czech Republic","50°03'37.2""N ","14°24'23.9""E",50.060333,14.406639,2,2,3
+"53","CZ3_F3","female","CZ3","Prague","core_North","Czech Republic","50°03'37.2""N ","14°24'23.9""E",50.060333,14.406639,2,2,3
+"54","CZ3_F4","female","CZ3","Prague","core_North","Czech Republic","50°03'37.2""N ","14°24'23.9""E",50.060333,14.406639,2,2,3
+"55","CZ3_F5","female","CZ3","Prague","core_North","Czech Republic","50°03'37.2""N ","14°24'23.9""E",50.060333,14.406639,2,2,3
+"56","CZ3_M1","male","CZ3","Prague","core_North","Czech Republic","50°03'37.2""N ","14°24'23.9""E",50.060333,14.406639,2,2,3
+"57","CZ3_M2","male","CZ3","Prague","core_North","Czech Republic","50°03'37.2""N ","14°24'23.9""E",50.060333,14.406639,2,2,3
+"58","CZ3_M3","male","CZ3","Prague","core_North","Czech Republic","50°03'37.2""N ","14°24'23.9""E",50.060333,14.406639,2,2,3
+"59","CZ3_M4","male","CZ3","Prague","core_North","Czech Republic","50°03'37.2""N ","14°24'23.9""E",50.060333,14.406639,2,2,3
+"60","CZ3_M5","male","CZ3","Prague","core_North","Czech Republic","50°03'37.2""N ","14°24'23.9""E",50.060333,14.406639,2,2,3
+"61","DE1_F1","female","DE1","Kassel","edge","Germany","51°18'33""N","9°29'51""E",51.309167,9.4975,3,3,4
+"62","DE1_F2","female","DE1","Kassel","edge","Germany","51°18'33""N","9°29'51""E",51.309167,9.4975,3,3,4
+"63","DE1_F3","female","DE1","Kassel","edge","Germany","51°18'33""N","9°29'51""E",51.309167,9.4975,3,3,4
+"64","DE1_F4","female","DE1","Kassel","edge","Germany","51°18'33""N","9°29'51""E",51.309167,9.4975,3,3,4
+"65","DE1_F5","female","DE1","Kassel","edge","Germany","51°18'33""N","9°29'51""E",51.309167,9.4975,3,3,4
+"66","DE1_M1","male","DE1","Kassel","edge","Germany","51°18'33""N","9°29'51""E",51.309167,9.4975,3,3,4
+"67","DE1_M2","male","DE1","Kassel","edge","Germany","51°18'33""N","9°29'51""E",51.309167,9.4975,3,3,4
+"68","DE1_M3","male","DE1","Kassel","edge","Germany","51°18'33""N","9°29'51""E",51.309167,9.4975,3,3,4
+"69","DE1_M4","male","DE1","Kassel","edge","Germany","51°18'33""N","9°29'51""E",51.309167,9.4975,3,3,4
+"70","DE1_M5","male","DE1","Kassel","edge","Germany","51°18'33""N","9°29'51""E",51.309167,9.4975,3,3,4
+"71","DE2_F1","female","DE2","Kassel","edge","Germany","51°17'34""N","9°28'24""E",51.292778,9.473333,3,3,4
+"72","DE2_F2","female","DE2","Kassel","edge","Germany","51°17'34""N","9°28'24""E",51.292778,9.473333,3,3,4
+"73","DE2_F3","female","DE2","Kassel","edge","Germany","51°17'34""N","9°28'24""E",51.292778,9.473333,3,3,4
+"74","DE2_F4","female","DE2","Kassel","edge","Germany","51°17'34""N","9°28'24""E",51.292778,9.473333,3,3,4
+"75","DE2_F5","female","DE2","Kassel","edge","Germany","51°17'34""N","9°28'24""E",51.292778,9.473333,3,3,4
+"76","DE2_M1","male","DE2","Kassel","edge","Germany","51°17'34""N","9°28'24""E",51.292778,9.473333,3,3,4
+"77","DE2_M2","male","DE2","Kassel","edge","Germany","51°17'34""N","9°28'24""E",51.292778,9.473333,3,3,4
+"78","DE2_M3","male","DE2","Kassel","edge","Germany","51°17'34""N","9°28'24""E",51.292778,9.473333,3,3,4
+"79","DE2_M4","male","DE2","Kassel","edge","Germany","51°17'34""N","9°28'24""E",51.292778,9.473333,3,3,4
+"80","DE2_M5","male","DE2","Kassel","edge","Germany","51°17'34""N","9°28'24""E",51.292778,9.473333,3,3,4
+"81","DE3_F1","female","DE3","Kassel","edge","Germany","51°19'45.1""N","9°22'07.5""E",51.329182,9.368758,3,3,4
+"82","DE3_F2","female","DE3","Kassel","edge","Germany","51°19'45.1""N","9°22'07.5""E",51.329182,9.368758,3,3,4
+"83","DE3_F3","female","DE3","Kassel","edge","Germany","51°19'45.1""N","9°22'07.5""E",51.329182,9.368758,3,3,4
+"84","DE3_F4","female","DE3","Kassel","edge","Germany","51°19'45.1""N","9°22'07.5""E",51.329182,9.368758,3,3,4
+"85","DE3_F5","female","DE3","Kassel","edge","Germany","51°19'45.1""N","9°22'07.5""E",51.329182,9.368758,3,3,4
+"86","DE3_M1","male","DE3","Kassel","edge","Germany","51°19'45.1""N","9°22'07.5""E",51.329182,9.368758,3,3,4
+"87","DE3_M2","male","DE3","Kassel","edge","Germany","51°19'45.1""N","9°22'07.5""E",51.329182,9.368758,3,3,4
+"88","DE3_M3","male","DE3","Kassel","edge","Germany","51°19'45.1""N","9°22'07.5""E",51.329182,9.368758,3,3,4
+"89","DE3_M4","male","DE3","Kassel","edge","Germany","51°19'45.1""N","9°22'07.5""E",51.329182,9.368758,3,3,4
+"90","DE3_M5","male","DE3","Kassel","edge","Germany","51°19'45.1""N","9°22'07.5""E",51.329182,9.368758,3,3,4
+"91","FR1_F1","female","FR1","Bordeaux","core_North","France","44°50'52.8""N ","0°41'16.8""W",44.848,-0.688,4,5,6
+"92","FR1_F2","female","FR1","Bordeaux","core_North","France","44°50'52.8""N ","0°41'16.8""W",44.848,-0.688,4,5,6
+"93","FR1_F3","female","FR1","Bordeaux","core_North","France","44°50'52.8""N ","0°41'16.8""W",44.848,-0.688,4,5,6
+"94","FR1_F4","female","FR1","Bordeaux","core_North","France","44°50'52.8""N ","0°41'16.8""W",44.848,-0.688,4,5,6
+"95","FR1_F6","female","FR1","Bordeaux","core_North","France","44°50'52.8""N ","0°41'16.8""W",44.848,-0.688,4,5,6
+"96","FR1_M1","male","FR1","Bordeaux","core_North","France","44°50'52.8""N ","0°41'16.8""W",44.848,-0.688,4,5,6
+"97","FR1_M2","male","FR1","Bordeaux","core_North","France","44°50'52.8""N ","0°41'16.8""W",44.848,-0.688,4,5,6
+"98","FR1_M3","male","FR1","Bordeaux","core_North","France","44°50'52.8""N ","0°41'16.8""W",44.848,-0.688,4,5,6
+"99","FR1_M4","male","FR1","Bordeaux","core_North","France","44°50'52.8""N ","0°41'16.8""W",44.848,-0.688,4,5,6
+"100","FR1_M5","male","FR1","Bordeaux","core_North","France","44°50'52.8""N ","0°41'16.8""W",44.848,-0.688,4,5,6
+"101","FR2_F1","female","FR2","Bordeaux","core_North","France","44°45'49.4""N","0°39'31.3""W",44.763722,-0.658694,4,5,6
+"102","FR2_F2","female","FR2","Bordeaux","core_North","France","44°45'49.4""N","0°39'31.3""W",44.763722,-0.658694,4,5,6
+"103","FR2_F3","female","FR2","Bordeaux","core_North","France","44°45'49.4""N","0°39'31.3""W",44.763722,-0.658694,4,5,6
+"104","FR2_F4","female","FR2","Bordeaux","core_North","France","44°45'49.4""N","0°39'31.3""W",44.763722,-0.658694,4,5,6
+"105","FR2_F5","female","FR2","Bordeaux","core_North","France","44°45'49.4""N","0°39'31.3""W",44.763722,-0.658694,4,5,6
+"106","FR2_M1","male","FR2","Bordeaux","core_North","France","44°45'49.4""N","0°39'31.3""W",44.763722,-0.658694,4,5,6
+"107","FR2_M2","male","FR2","Bordeaux","core_North","France","44°45'49.4""N","0°39'31.3""W",44.763722,-0.658694,4,5,6
+"108","FR2_M3","male","FR2","Bordeaux","core_North","France","44°45'49.4""N","0°39'31.3""W",44.763722,-0.658694,4,5,6
+"109","FR2_M4","male","FR2","Bordeaux","core_North","France","44°45'49.4""N","0°39'31.3""W",44.763722,-0.658694,4,5,6
+"110","FR2_M5","male","FR2","Bordeaux","core_North","France","44°45'49.4""N","0°39'31.3""W",44.763722,-0.658694,4,5,6
+"111","FR3_F1","female","FR3","Bordeaux","core_North","France","44°53'26.9""N","0°39'05.8""W",44.890806,-0.651611,4,5,6
+"112","FR3_F2","female","FR3","Bordeaux","core_North","France","44°53'26.9""N","0°39'05.8""W",44.890806,-0.651611,4,5,6
+"113","FR3_F3","female","FR3","Bordeaux","core_North","France","44°53'26.9""N","0°39'05.8""W",44.890806,-0.651611,4,5,6
+"114","FR3_F4","female","FR3","Bordeaux","core_North","France","44°53'26.9""N","0°39'05.8""W",44.890806,-0.651611,4,5,6
+"115","FR3_F5","female","FR3","Bordeaux","core_North","France","44°53'26.9""N","0°39'05.8""W",44.890806,-0.651611,4,5,6
+"116","FR3_M1","male","FR3","Bordeaux","core_North","France","44°53'26.9""N","0°39'05.8""W",44.890806,-0.651611,4,5,6
+"117","FR3_M2","male","FR3","Bordeaux","core_North","France","44°53'26.9""N","0°39'05.8""W",44.890806,-0.651611,4,5,6
+"118","FR3_M3","male","FR3","Bordeaux","core_North","France","44°53'26.9""N","0°39'05.8""W",44.890806,-0.651611,4,5,6
+"119","FR3_M4","male","FR3","Bordeaux","core_North","France","44°53'26.9""N","0°39'05.8""W",44.890806,-0.651611,4,5,6
+"120","FR3_M5","male","FR3","Bordeaux","core_North","France","44°53'26.9""N","0°39'05.8""W",44.890806,-0.651611,4,5,6
+"121","IL1_F1","female","IL1","Tel-Aviv","refugium","Israel"," 32°41'15.4""N","35°39'27.8""E ",32.687611,35.657722,5,6,7
+"122","IL1_F2","female","IL1","Tel-Aviv","refugium","Israel"," 32°41'15.4""N","35°39'27.8""E ",32.687611,35.657722,5,6,7
+"123","IL1_F3","female","IL1","Tel-Aviv","refugium","Israel"," 32°41'15.4""N","35°39'27.8""E ",32.687611,35.657722,5,6,7
+"124","IL1_F4","female","IL1","Tel-Aviv","refugium","Israel"," 32°41'15.4""N","35°39'27.8""E ",32.687611,35.657722,5,6,7
+"125","IL1_F5","female","IL1","Tel-Aviv","refugium","Israel"," 32°41'15.4""N","35°39'27.8""E ",32.687611,35.657722,5,6,7
+"126","IL1_M1","male","IL1","Tel-Aviv","refugium","Israel"," 32°41'15.4""N","35°39'27.8""E ",32.687611,35.657722,5,6,7
+"127","IL1_M2","male","IL1","Tel-Aviv","refugium","Israel"," 32°41'15.4""N","35°39'27.8""E ",32.687611,35.657722,5,6,7
+"128","IL1_M3","male","IL1","Tel-Aviv","refugium","Israel"," 32°41'15.4""N","35°39'27.8""E ",32.687611,35.657722,5,6,7
+"129","IL1_M4","male","IL1","Tel-Aviv","refugium","Israel"," 32°41'15.4""N","35°39'27.8""E ",32.687611,35.657722,5,6,7
+"130","IL1_M5","male","IL1","Tel-Aviv","refugium","Israel"," 32°41'15.4""N","35°39'27.8""E ",32.687611,35.657722,5,6,7
+"131","IL2_F1","female","IL2","Tel-Aviv","refugium","Israel","32°06'50.8""N","34°48'31.9""E",32.114111,34.808861,5,6,7
+"132","IL2_F2","female","IL2","Tel-Aviv","refugium","Israel","32°06'50.8""N","34°48'31.9""E",32.114111,34.808861,5,6,7
+"133","IL2_F3","female","IL2","Tel-Aviv","refugium","Israel","32°06'50.8""N","34°48'31.9""E",32.114111,34.808861,5,6,7
+"134","IL2_F4","female","IL2","Tel-Aviv","refugium","Israel","32°06'50.8""N","34°48'31.9""E",32.114111,34.808861,5,6,7
+"135","IL2_F5","female","IL2","Tel-Aviv","refugium","Israel","32°06'50.8""N","34°48'31.9""E",32.114111,34.808861,5,6,7
+"136","IL2_M1","male","IL2","Tel-Aviv","refugium","Israel","32°06'50.8""N","34°48'31.9""E",32.114111,34.808861,5,6,7
+"137","IL2_M2","male","IL2","Tel-Aviv","refugium","Israel","32°06'50.8""N","34°48'31.9""E",32.114111,34.808861,5,6,7
+"138","IL2_M3","male","IL2","Tel-Aviv","refugium","Israel","32°06'50.8""N","34°48'31.9""E",32.114111,34.808861,5,6,7
+"139","IL2_M4","male","IL2","Tel-Aviv","refugium","Israel","32°06'50.8""N","34°48'31.9""E",32.114111,34.808861,5,6,7
+"140","IL2_M5","male","IL2","Tel-Aviv","refugium","Israel","32°06'50.8""N","34°48'31.9""E",32.114111,34.808861,5,6,7
+"141","IL3_F1","female","IL3","Tel-Aviv","refugium","Israel","31°48'59.1""N","35°06'44.4""E",31.816417,35.112333,5,6,7
+"142","IL3_F2","female","IL3","Tel-Aviv","refugium","Israel","31°48'59.1""N","35°06'44.4""E",31.816417,35.112333,5,6,7
+"143","IL3_F3","female","IL3","Tel-Aviv","refugium","Israel","31°48'59.1""N","35°06'44.4""E",31.816417,35.112333,5,6,7
+"144","IL3_F4","female","IL3","Tel-Aviv","refugium","Israel","31°48'59.1""N","35°06'44.4""E",31.816417,35.112333,5,6,7
+"145","IL3_F5","female","IL3","Tel-Aviv","refugium","Israel","31°48'59.1""N","35°06'44.4""E",31.816417,35.112333,5,6,7
+"146","IL3_M1","male","IL3","Tel-Aviv","refugium","Israel","31°48'59.1""N","35°06'44.4""E",31.816417,35.112333,5,6,7
+"147","IL3_M2","male","IL3","Tel-Aviv","refugium","Israel","31°48'59.1""N","35°06'44.4""E",31.816417,35.112333,5,6,7
+"148","IL3_M3","male","IL3","Tel-Aviv","refugium","Israel","31°48'59.1""N","35°06'44.4""E",31.816417,35.112333,5,6,7
+"149","IL3_M4","male","IL3","Tel-Aviv","refugium","Israel","31°48'59.1""N","35°06'44.4""E",31.816417,35.112333,5,6,7
+"150","IL3_M5","male","IL3","Tel-Aviv","refugium","Israel","31°48'59.1""N","35°06'44.4""E",31.816417,35.112333,5,6,7
+"151","NL1_F1","female","NL1","Wageningen","edge","Netherlands","51°45'2.14459""N","5°52'53.88609""E",51.750596,5.881635,3,3,4
+"152","NL1_F2","female","NL1","Wageningen","edge","Netherlands","51°45'2.14459""N","5°52'53.88609""E",51.750596,5.881635,3,3,4
+"153","NL1_F3","female","NL1","Wageningen","edge","Netherlands","51°45'2.14459""N","5°52'53.88609""E",51.750596,5.881635,3,3,4
+"154","NL1_F4","female","NL1","Wageningen","edge","Netherlands","51°45'2.14459""N","5°52'53.88609""E",51.750596,5.881635,3,3,4
+"155","NL1_F5","female","NL1","Wageningen","edge","Netherlands","51°45'2.14459""N","5°52'53.88609""E",51.750596,5.881635,3,3,4
+"156","NL1_M1","male","NL1","Wageningen","edge","Netherlands","51°45'2.14459""N","5°52'53.88609""E",51.750596,5.881635,3,3,4
+"157","NL1_M2","male","NL1","Wageningen","edge","Netherlands","51°45'2.14459""N","5°52'53.88609""E",51.750596,5.881635,3,3,4
+"158","NL1_M3","male","NL1","Wageningen","edge","Netherlands","51°45'2.14459""N","5°52'53.88609""E",51.750596,5.881635,3,3,4
+"159","NL1_M4","male","NL1","Wageningen","edge","Netherlands","51°45'2.14459""N","5°52'53.88609""E",51.750596,5.881635,3,3,4
+"160","NL1_M5","male","NL1","Wageningen","edge","Netherlands","51°45'2.14459""N","5°52'53.88609""E",51.750596,5.881635,3,3,4
+"161","NL2_F1","female","NL2","Wageningen","edge","Netherlands","51°50'55.39329""N","5°52'15.90019""E",51.84872,5.871083,3,4,5
+"162","NL2_F2","female","NL2","Wageningen","edge","Netherlands","51°50'55.39329""N","5°52'15.90019""E",51.84872,5.871083,3,4,5
+"163","NL2_F3","female","NL2","Wageningen","edge","Netherlands","51°50'55.39329""N","5°52'15.90019""E",51.84872,5.871083,3,4,5
+"164","NL2_F4","female","NL2","Wageningen","edge","Netherlands","51°50'55.39329""N","5°52'15.90019""E",51.84872,5.871083,3,4,5
+"165","NL2_F5","female","NL2","Wageningen","edge","Netherlands","51°50'55.39329""N","5°52'15.90019""E",51.84872,5.871083,3,4,5
+"166","NL2_M1","male","NL2","Wageningen","edge","Netherlands","51°50'55.39329""N","5°52'15.90019""E",51.84872,5.871083,3,4,5
+"167","NL2_M2","male","NL2","Wageningen","edge","Netherlands","51°50'55.39329""N","5°52'15.90019""E",51.84872,5.871083,3,4,5
+"168","NL2_M3","male","NL2","Wageningen","edge","Netherlands","51°50'55.39329""N","5°52'15.90019""E",51.84872,5.871083,3,4,5
+"169","NL2_M4","male","NL2","Wageningen","edge","Netherlands","51°50'55.39329""N","5°52'15.90019""E",51.84872,5.871083,3,4,5
+"170","NL2_M5","male","NL2","Wageningen","edge","Netherlands","51°50'55.39329""N","5°52'15.90019""E",51.84872,5.871083,3,4,5
+"171","NL3_F1","female","NL3","Wageningen","edge","Netherlands","51°55'22.10240""N","6°04'58.53680""E",51.922806,6.082927,3,3,4
+"172","NL3_F2","female","NL3","Wageningen","edge","Netherlands","51°55'22.10240""N","6°04'58.53680""E",51.922806,6.082927,3,3,4
+"173","NL3_F3","female","NL3","Wageningen","edge","Netherlands","51°55'22.10240""N","6°04'58.53680""E",51.922806,6.082927,3,3,4
+"174","NL3_F4","female","NL3","Wageningen","edge","Netherlands","51°55'22.10240""N","6°04'58.53680""E",51.922806,6.082927,3,3,4
+"175","NL3_F5","female","NL3","Wageningen","edge","Netherlands","51°55'22.10240""N","6°04'58.53680""E",51.922806,6.082927,3,3,4
+"176","NL3_M1","male","NL3","Wageningen","edge","Netherlands","51°55'22.10240""N","6°04'58.53680""E",51.922806,6.082927,3,3,4
+"177","NL3_M2","male","NL3","Wageningen","edge","Netherlands","51°55'22.10240""N","6°04'58.53680""E",51.922806,6.082927,3,3,4
+"178","NL3_M3","male","NL3","Wageningen","edge","Netherlands","51°55'22.10240""N","6°04'58.53680""E",51.922806,6.082927,3,3,4
+"179","NL3_M4","male","NL3","Wageningen","edge","Netherlands","51°55'22.10240""N","6°04'58.53680""E",51.922806,6.082927,3,3,4
+"180","NL3_M5","male","NL3","Wageningen","edge","Netherlands","51°55'22.10240""N","6°04'58.53680""E",51.922806,6.082927,3,3,4
+"181","UK1_F1","female","UK1","Oxford","edge","UK","51°45'07.4""N","1°16'15.7""W",51.752056,-1.271028,3,4,5
+"182","UK1_F2","female","UK1","Oxford","edge","UK","51°45'07.4""N","1°16'15.7""W",51.752056,-1.271028,3,4,5
+"183","UK1_F3","female","UK1","Oxford","edge","UK","51°45'07.4""N","1°16'15.7""W",51.752056,-1.271028,3,4,5
+"184","UK1_F4","female","UK1","Oxford","edge","UK","51°45'07.4""N","1°16'15.7""W",51.752056,-1.271028,3,4,5
+"185","UK1_F5","female","UK1","Oxford","edge","UK","51°45'07.4""N","1°16'15.7""W",51.752056,-1.271028,3,4,5
+"186","UK1_M1","male","UK1","Oxford","edge","UK","51°45'07.4""N","1°16'15.7""W",51.752056,-1.271028,3,4,5
+"187","UK1_M2","male","UK1","Oxford","edge","UK","51°45'07.4""N","1°16'15.7""W",51.752056,-1.271028,3,4,5
+"188","UK1_M3","male","UK1","Oxford","edge","UK","51°45'07.4""N","1°16'15.7""W",51.752056,-1.271028,3,4,5
+"189","UK1_M4","male","UK1","Oxford","edge","UK","51°45'07.4""N","1°16'15.7""W",51.752056,-1.271028,3,4,5
+"190","UK1_M5","male","UK1","Oxford","edge","UK","51°45'07.4""N","1°16'15.7""W",51.752056,-1.271028,3,4,5
+"191","UK2_F1","female","UK2","Oxford","edge","UK","50°49'07.7""N","1°05'14.2""W",50.818806,-1.087278,3,4,5
+"192","UK2_F2","female","UK2","Oxford","edge","UK","50°49'07.7""N","1°05'14.2""W",50.818806,-1.087278,3,4,5
+"193","UK2_F3","female","UK2","Oxford","edge","UK","50°49'07.7""N","1°05'14.2""W",50.818806,-1.087278,3,4,5
+"194","UK2_F4","female","UK2","Oxford","edge","UK","50°49'07.7""N","1°05'14.2""W",50.818806,-1.087278,3,4,5
+"195","UK2_F5","female","UK2","Oxford","edge","UK","50°49'07.7""N","1°05'14.2""W",50.818806,-1.087278,3,4,5
+"196","UK2_M1","male","UK2","Oxford","edge","UK","50°49'07.7""N","1°05'14.2""W",50.818806,-1.087278,3,4,5
+"197","UK2_M2","male","UK2","Oxford","edge","UK","50°49'07.7""N","1°05'14.2""W",50.818806,-1.087278,3,4,5
+"198","UK2_M3","male","UK2","Oxford","edge","UK","50°49'07.7""N","1°05'14.2""W",50.818806,-1.087278,3,4,5
+"199","UK2_M4","male","UK2","Oxford","edge","UK","50°49'07.7""N","1°05'14.2""W",50.818806,-1.087278,3,4,5
+"200","UK2_M5","male","UK2","Oxford","edge","UK","50°49'07.7""N","1°05'14.2""W",50.818806,-1.087278,3,4,5
+"201","UK3_F1","female","UK3","Oxford","edge","UK","51°32'27.5""N","0°29'09.3""W",51.540972,-0.485917,3,4,5
+"202","UK3_F2","female","UK3","Oxford","edge","UK","51°32'27.5""N","0°29'09.3""W",51.540972,-0.485917,3,4,5
+"203","UK3_F3","female","UK3","Oxford","edge","UK","51°32'27.5""N","0°29'09.3""W",51.540972,-0.485917,3,4,5
+"204","UK3_F4","female","UK3","Oxford","edge","UK","51°32'27.5""N","0°29'09.3""W",51.540972,-0.485917,3,4,5
+"205","UK3_F5","female","UK3","Oxford","edge","UK","51°32'27.5""N","0°29'09.3""W",51.540972,-0.485917,3,4,5
+"206","UK3_M1","male","UK3","Oxford","edge","UK","51°32'27.5""N","0°29'09.3""W",51.540972,-0.485917,3,4,5
+"207","UK3_M2","male","UK3","Oxford","edge","UK","51°32'27.5""N","0°29'09.3""W",51.540972,-0.485917,3,4,5
+"208","UK3_M3","male","UK3","Oxford","edge","UK","51°32'27.5""N","0°29'09.3""W",51.540972,-0.485917,3,4,5
+"209","UK3_M4","male","UK3","Oxford","edge","UK","51°32'27.5""N","0°29'09.3""W",51.540972,-0.485917,3,4,5
+"210","UK3_M5","male","UK3","Oxford","edge","UK","51°32'27.5""N","0°29'09.3""W",51.540972,-0.485917,3,4,5
+"211","P12_F1","female","P12","Salzgitter","core_North","Germany","","",52.1004,10.4233,4,5,6
+"212","P12_F2","female","P12","Salzgitter","core_North","Germany","","",52.1004,10.4233,4,5,6
+"213","P12_F3","female","P12","Salzgitter","core_North","Germany","","",52.1004,10.4233,4,5,6
+"214","P12_F4","female","P12","Salzgitter","core_North","Germany","","",52.1004,10.4233,4,5,6
+"215","P12_F5","female","P12","Salzgitter","core_North","Germany","","",52.1004,10.4233,4,5,6
+"216","P12_M1","male","P12","Salzgitter","core_North","Germany","","",52.1004,10.4233,4,5,6
+"217","P12_M2","male","P12","Salzgitter","core_North","Germany","","",52.1004,10.4233,4,5,6
+"218","P12_M3","male","P12","Salzgitter","core_North","Germany","","",52.1004,10.4233,4,5,6
+"219","P12_M4","male","P12","Salzgitter","core_North","Germany","","",52.1004,10.4233,4,5,6
+"220","P12_M5","male","P12","Salzgitter","core_North","Germany","","",52.1004,10.4233,4,5,6
+"221","P14_F1","female","P14","Milano-Brescia","core_North","Italy","","",45.5562567,10.2020851,1,1,2
+"222","P14_F2","female","P14","Milano-Brescia","core_North","Italy","","",45.5562567,10.2020851,1,1,2
+"223","P14_F3","female","P14","Milano-Brescia","core_North","Italy","","",45.5562567,10.2020851,1,1,2
+"224","P14_F4","female","P14","Milano-Brescia","core_North","Italy","","",45.5562567,10.2020851,1,1,2
+"225","P14_F5","female","P14","Milano-Brescia","core_North","Italy","","",45.5562567,10.2020851,1,1,2
+"226","P14_M1","male","P14","Milano-Brescia","core_North","Italy","","",45.5562567,10.2020851,1,1,2
+"227","P14_M2","male","P14","Milano-Brescia","core_North","Italy","","",45.5562567,10.2020851,1,1,2
+"228","P14_M3","male","P14","Milano-Brescia","core_North","Italy","","",45.5562567,10.2020851,1,1,2
+"229","P14_M4","male","P14","Milano-Brescia","core_North","Italy","","",45.5562567,10.2020851,1,1,2
+"230","P14_M5","male","P14","Milano-Brescia","core_North","Italy","","",45.5562567,10.2020851,1,1,2
+"231","P15_F1","female","P15","San_Vittorino","core_South","Italy","","",41.917411,12.79571,1,1,2
+"232","P15_F2","female","P15","San_Vittorino","core_South","Italy","","",41.917411,12.79571,1,1,2
+"233","P15_F3","female","P15","San_Vittorino","core_South","Italy","","",41.917411,12.79571,1,1,2
+"234","P15_F4","female","P15","San_Vittorino","core_South","Italy","","",41.917411,12.79571,1,1,2
+"235","P15_F5","female","P15","San_Vittorino","core_South","Italy","","",41.917411,12.79571,1,1,2
+"236","P15_M1","male","P15","San_Vittorino","core_South","Italy","","",41.917411,12.79571,1,1,2
+"237","P15_M2","male","P15","San_Vittorino","core_South","Italy","","",41.917411,12.79571,1,1,2
+"238","P15_M3","male","P15","San_Vittorino","core_South","Italy","","",41.917411,12.79571,1,1,2
+"239","P15_M4","male","P15","San_Vittorino","core_South","Italy","","",41.917411,12.79571,1,1,2
+"240","P15_M5","male","P15","San_Vittorino","core_South","Italy","","",41.917411,12.79571,1,1,2
+"241","P16_F1","female","P16","Vodice","core_South","Croatia","","",43.76176,15.7749674,1,1,1
+"242","P16_F2","female","P16","Vodice","core_South","Croatia","","",43.76176,15.7749674,1,1,1
+"243","P16_F3","female","P16","Vodice","core_South","Croatia","","",43.76176,15.7749674,1,1,1
+"244","P16_F4","female","P16","Vodice","core_South","Croatia","","",43.76176,15.7749674,1,1,1
+"245","P16_F5","female","P16","Vodice","core_South","Croatia","","",43.76176,15.7749674,1,1,1
+"246","P16_M1","male","P16","Vodice","core_South","Croatia","","",43.76176,15.7749674,1,1,1
+"247","P16_M2","male","P16","Vodice","core_South","Croatia","","",43.76176,15.7749674,1,1,1
+"248","P16_M3","male","P16","Vodice","core_South","Croatia","","",43.76176,15.7749674,1,1,1
+"249","P16_M4","male","P16","Vodice","core_South","Croatia","","",43.76176,15.7749674,1,1,1
+"250","P16_M5","male","P16","Vodice","core_South","Croatia","","",43.76176,15.7749674,1,1,1
+"251","P17_F1","female","P17","Le_Port_d_Alon","core_North","France","","",43.14871,5.71043,4,5,6
+"252","P17_F2","female","P17","Le_Port_d_Alon","core_North","France","","",43.14871,5.71043,4,5,6
+"253","P17_F3","female","P17","Le_Port_d_Alon","core_North","France","","",43.14871,5.71043,4,5,6
+"254","P17_F4","female","P17","Le_Port_d_Alon","core_North","France","","",43.14871,5.71043,4,5,6
+"255","P17_F5","female","P17","Le_Port_d_Alon","core_North","France","","",43.14871,5.71043,4,5,6
+"256","P17_M1","male","P17","Le_Port_d_Alon","core_North","France","","",43.14871,5.71043,4,5,6
+"257","P17_M2","male","P17","Le_Port_d_Alon","core_North","France","","",43.14871,5.71043,4,5,6
+"258","P17_M3","male","P17","Le_Port_d_Alon","core_North","France","","",43.14871,5.71043,4,5,6
+"259","P17_M4","male","P17","Le_Port_d_Alon","core_North","France","","",43.14871,5.71043,4,5,6
+"260","P17_M5","male","P17","Le_Port_d_Alon","core_North","France","","",43.14871,5.71043,4,5,6
+"261","P19_F1","female","P19","Manduria","core_South","Italy","","",40.4166969,17.6213652,1,1,1
+"262","P19_F2","female","P19","Manduria","core_South","Italy","","",40.4166969,17.6213652,1,1,1
+"263","P19_F3","female","P19","Manduria","core_South","Italy","","",40.4166969,17.6213652,1,1,1
+"264","P19_F4","female","P19","Manduria","core_South","Italy","","",40.4166969,17.6213652,1,1,1
+"265","P19_F5","female","P19","Manduria","core_South","Italy","","",40.4166969,17.6213652,1,1,1
+"266","P19_M1","male","P19","Manduria","core_South","Italy","","",40.4166969,17.6213652,1,1,1
+"267","P19_M2","male","P19","Manduria","core_South","Italy","","",40.4166969,17.6213652,1,1,1
+"268","P19_M3","male","P19","Manduria","core_South","Italy","","",40.4166969,17.6213652,1,1,1
+"269","P19_M4","male","P19","Manduria","core_South","Italy","","",40.4166969,17.6213652,1,1,1
+"270","P19_M5","male","P19","Manduria","core_South","Italy","","",40.4166969,17.6213652,1,1,1
+"271","P1_F1","female","P1","Luxemburg","core_North","Luxembourg","","",49.8288,5.9507,3,3,4
+"272","P1_F2","female","P1","Luxemburg","core_North","Luxembourg","","",49.8288,5.9507,3,3,4
+"273","P1_F3","female","P1","Luxemburg","core_North","Luxembourg","","",49.8288,5.9507,3,3,4
+"274","P1_F4","female","P1","Luxemburg","core_North","Luxembourg","","",49.8288,5.9507,3,3,4
+"275","P1_F5","female","P1","Luxemburg","core_North","Luxembourg","","",49.8288,5.9507,3,3,4
+"276","P1_M1","male","P1","Luxemburg","core_North","Luxembourg","","",49.8288,5.9507,3,3,4
+"277","P1_M2","male","P1","Luxemburg","core_North","Luxembourg","","",49.8288,5.9507,3,3,4
+"278","P1_M3","male","P1","Luxemburg","core_North","Luxembourg","","",49.8288,5.9507,3,3,4
+"279","P1_M4","male","P1","Luxemburg","core_North","Luxembourg","","",49.8288,5.9507,3,3,4
+"280","P1_M5","male","P1","Luxemburg","core_North","Luxembourg","","",49.8288,5.9507,3,3,4
+"281","P20_F1","female","P20","Rhodes_Island","core_South","Greece","","",36.37766667,28.03290833,1,1,1
+"282","P20_F2","female","P20","Rhodes_Island","core_South","Greece","","",36.37766667,28.03290833,1,1,1
+"283","P20_F3","female","P20","Rhodes_Island","core_South","Greece","","",36.37766667,28.03290833,1,1,1
+"284","P20_F4","female","P20","Rhodes_Island","core_South","Greece","","",36.37766667,28.03290833,1,1,1
+"285","P20_F5","female","P20","Rhodes_Island","core_South","Greece","","",36.37766667,28.03290833,1,1,1
+"286","P20_M1","male","P20","Rhodes_Island","core_South","Greece","","",36.37766667,28.03290833,1,1,1
+"287","P20_M2","male","P20","Rhodes_Island","core_South","Greece","","",36.37766667,28.03290833,1,1,1
+"288","P20_M3","male","P20","Rhodes_Island","core_South","Greece","","",36.37766667,28.03290833,1,1,1
+"289","P20_M4","male","P20","Rhodes_Island","core_South","Greece","","",36.37766667,28.03290833,1,1,1
+"290","P20_M5","male","P20","Rhodes_Island","core_South","Greece","","",36.37766667,28.03290833,1,1,1
+"291","P21_F1","female","P21","Athens","core_South","Greece","","",37.965556,23.786389,1,1,1
+"292","P21_F2","female","P21","Athens","core_South","Greece","","",37.965556,23.786389,1,1,1
+"293","P21_F3","female","P21","Athens","core_South","Greece","","",37.965556,23.786389,1,1,1
+"294","P21_F4","female","P21","Athens","core_South","Greece","","",37.965556,23.786389,1,1,1
+"295","P21_F5","female","P21","Athens","core_South","Greece","","",37.965556,23.786389,1,1,1
+"296","P21_M1","male","P21","Athens","core_South","Greece","","",37.965556,23.786389,1,1,1
+"297","P21_M2","male","P21","Athens","core_South","Greece","","",37.965556,23.786389,1,1,1
+"298","P21_M3","male","P21","Athens","core_South","Greece","","",37.965556,23.786389,1,1,1
+"299","P21_M4","male","P21","Athens","core_South","Greece","","",37.965556,23.786389,1,1,1
+"300","P21_M5","male","P21","Athens","core_South","Greece","","",37.965556,23.786389,1,1,1
+"301","P22_F1","female","P22","Durres","core_South","Albania","","",41.318247,19.44981,1,1,1
+"302","P22_F2","female","P22","Durres","core_South","Albania","","",41.318247,19.44981,1,1,1
+"303","P22_F3","female","P22","Durres","core_South","Albania","","",41.318247,19.44981,1,1,1
+"304","P22_F4","female","P22","Durres","core_South","Albania","","",41.318247,19.44981,1,1,1
+"305","P22_F5","female","P22","Durres","core_South","Albania","","",41.318247,19.44981,1,1,1
+"306","P22_M1","male","P22","Durres","core_South","Albania","","",41.318247,19.44981,1,1,1
+"307","P22_M2","male","P22","Durres","core_South","Albania","","",41.318247,19.44981,1,1,1
+"308","P22_M3","male","P22","Durres","core_South","Albania","","",41.318247,19.44981,1,1,1
+"309","P22_M4","male","P22","Durres","core_South","Albania","","",41.318247,19.44981,1,1,1
+"310","P22_M5","male","P22","Durres","core_South","Albania","","",41.318247,19.44981,1,1,1
+"311","P3_F1","female","P3","UxbridgeLDN","edge","UK","","",51.53,-0.46,3,4,5
+"312","P3_F2","female","P3","UxbridgeLDN","edge","UK","","",51.53,-0.46,3,4,5
+"313","P3_F3","female","P3","UxbridgeLDN","edge","UK","","",51.53,-0.46,3,4,5
+"314","P3_F4","female","P3","UxbridgeLDN","edge","UK","","",51.53,-0.46,3,4,5
+"315","P3_F5","female","P3","UxbridgeLDN","edge","UK","","",51.53,-0.46,3,4,5
+"316","P3_M1","male","P3","UxbridgeLDN","edge","UK","","",51.53,-0.46,3,3,4
+"317","P3_M2","male","P3","UxbridgeLDN","edge","UK","","",51.53,-0.46,3,4,5
+"318","P3_M3","male","P3","UxbridgeLDN","edge","UK","","",51.53,-0.46,3,4,5
+"319","P3_M4","male","P3","UxbridgeLDN","edge","UK","","",51.53,-0.46,3,3,4
+"320","P3_M5","male","P3","UxbridgeLDN","edge","UK","","",51.53,-0.46,3,4,5
+"321","P4_F1","female","P4","Noto","core_South","Italy","","",36.91838,15.09686,1,1,2
+"322","P4_F2","female","P4","Noto","core_South","Italy","","",36.91838,15.09686,1,1,2
+"323","P4_F3","female","P4","Noto","core_South","Italy","","",36.91838,15.09686,1,1,2
+"324","P4_F4","female","P4","Noto","core_South","Italy","","",36.91838,15.09686,1,1,2
+"325","P4_F5","female","P4","Noto","core_South","Italy","","",36.91838,15.09686,1,1,2
+"326","P4_M1","male","P4","Noto","core_South","Italy","","",36.91838,15.09686,1,1,2
+"327","P4_M2","male","P4","Noto","core_South","Italy","","",36.91838,15.09686,1,1,2
+"328","P4_M3","male","P4","Noto","core_South","Italy","","",36.91838,15.09686,1,1,2
+"329","P4_M4","male","P4","Noto","core_South","Italy","","",36.91838,15.09686,1,1,2
+"330","P4_M5","male","P4","Noto","core_South","Italy","","",36.91838,15.09686,1,1,2
+"331","P5_F1","female","P5","Ehrenkirchen","core_North","Germany","","",47.92502,7.76174,4,5,6
+"332","P5_F2","female","P5","Ehrenkirchen","core_North","Germany","","",47.92502,7.76174,4,5,6
+"333","P5_F3","female","P5","Ehrenkirchen","core_North","Germany","","",47.92502,7.76174,4,5,6
+"334","P5_F4","female","P5","Ehrenkirchen","core_North","Germany","","",47.92502,7.76174,4,5,6
+"335","P5_F5","female","P5","Ehrenkirchen","core_North","Germany","","",47.92502,7.76174,4,5,6
+"336","P5_M1","male","P5","Ehrenkirchen","core_North","Germany","","",47.92502,7.76174,4,5,6
+"337","P5_M2","male","P5","Ehrenkirchen","core_North","Germany","","",47.92502,7.76174,4,5,6
+"338","P5_M3","male","P5","Ehrenkirchen","core_North","Germany","","",47.92502,7.76174,4,5,6
+"339","P5_M4","male","P5","Ehrenkirchen","core_North","Germany","","",47.92502,7.76174,4,5,6
+"340","P5_M5","male","P5","Ehrenkirchen","core_North","Germany","","",47.92502,7.76174,4,5,6
+"341","P6_F1","female","P6","Vienna","core_North","Austria","","",48.204906,16.365525,2,2,3
+"342","P6_F2","female","P6","Vienna","core_North","Austria","","",48.204906,16.365525,2,2,3
+"343","P6_F3","female","P6","Vienna","core_North","Austria","","",48.204906,16.365525,2,2,3
+"344","P6_F4","female","P6","Vienna","core_North","Austria","","",48.204906,16.365525,2,2,3
+"345","P6_F5","female","P6","Vienna","core_North","Austria","","",48.204906,16.365525,2,2,3
+"346","P6_M1","male","P6","Vienna","core_North","Austria","","",48.204906,16.365525,2,2,3
+"347","P6_M2","male","P6","Vienna","core_North","Austria","","",48.204906,16.365525,2,2,3
+"348","P6_M3","male","P6","Vienna","core_North","Austria","","",48.204906,16.365525,2,2,3
+"349","P6_M4","male","P6","Vienna","core_North","Austria","","",48.204906,16.365525,2,2,3
+"350","P6_M5","male","P6","Vienna","core_North","Austria","","",48.204906,16.365525,2,2,3
+"351","P9_F1","female","P9","Deir_Tamich","refugium","Lebanon","","",33.941,35.6203,5,6,7
+"352","P9_F2","female","P9","Deir_Tamich","refugium","Lebanon","","",33.941,35.6203,5,6,7
+"353","P9_F3","female","P9","Deir_Tamich","refugium","Lebanon","","",33.941,35.6203,5,6,7
+"354","P9_F4","female","P9","Deir_Tamich","refugium","Lebanon","","",33.941,35.6203,5,6,7
+"355","P9_F5","female","P9","Deir_Tamich","refugium","Lebanon","","",33.941,35.6203,5,6,7
+"356","P9_M1","male","P9","Deir_Tamich","refugium","Lebanon","","",33.941,35.6203,5,6,7
+"357","P9_M2","male","P9","Deir_Tamich","refugium","Lebanon","","",33.941,35.6203,5,6,7
+"358","P9_M3","male","P9","Deir_Tamich","refugium","Lebanon","","",33.941,35.6203,5,6,7
+"359","P9_M4","male","P9","Deir_Tamich","refugium","Lebanon","","",33.941,35.6203,5,6,7
+"360","P9_M5","male","P9","Deir_Tamich","refugium","Lebanon","","",33.941,35.6203,5,6,7
