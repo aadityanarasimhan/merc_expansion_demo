@@ -1,6 +1,6 @@
 # LD decay
 
-We estimated LD using plink2, using the following script on the final SNP VCF generated in ../variant_calling/README.md
+We estimated LD using plink2, using the following script on the final SNP VCF generated [before](../variant_calling)
 
 ```
 ml plink2
