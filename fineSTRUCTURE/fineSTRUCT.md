@@ -147,7 +147,6 @@ cz_at            2          central E
 leading_edge     3          leading edge
 central          4          central
 rear_edge        5          rear edge
-rear_edge        5
 ```
 
 The final figures are:
