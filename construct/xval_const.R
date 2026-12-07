@@ -7,7 +7,6 @@
 #   3. Plot predictive performance vs K to identify the elbow.
 #   4. Compute layer contributions (variance explained per layer) per K.
 #
-# Inputs: same as run_construct.R (./construct_inputs/)
 #
 # Usage: Rscript run_cv.R <K_max> <n_reps>
 #   e.g. Rscript run_cv.R 6 8
@@ -27,7 +26,7 @@ cat("running x-validation: K = 1..", K_max, ", n_reps =", n_reps, "\n", sep = ""
 indir <- "construct_inputs"
 out_prefix <- "merc_xval"
 
-# parallelisation: set these to match cores you've requested
+# parallelisation: set these to match cores requested
 n_nodes <- 8
 
 # ---- load inputs ----
