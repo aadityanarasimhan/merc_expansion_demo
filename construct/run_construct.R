@@ -1,13 +1,7 @@
-# conStruct analysis with two ggplot-based visualisations:
-#   1. STRUCTURE-style stacked barplots of admixture proportions
-#   2. Admixture pie charts overlaid on a geographic map
-#
-# Plus MCMC convergence diagnostics:
+# MCMC convergence diagnostics:
 #   - Trace plots per parameter per chain
-#   - Gelman-Rubin R-hat (between-chain convergence)
+#   - R-hat (between-chain convergence)
 #   - Effective sample size (ESS) per parameter
-#
-# Assumes prep step has been run and outputs sit in ./construct_inputs/
 #
 # Usage: Rscript run_construct.R <K>
 #   e.g. Rscript run_construct.R 3
@@ -138,7 +132,7 @@ pop_meta <- unique(meta[, c("population", "region", "area", "lat", "lon")])
 pop_meta <- pop_meta[match(pop_order, pop_meta$population), ]
 
 # ============================================================
-# visualisation 1: STRUCTURE-style stacked barplot (ggplot)
+# graph 1: barplot
 # ============================================================
 admix_long <- as.data.frame(admix.props) %>%
   tibble::rownames_to_column("population") %>%
@@ -174,7 +168,7 @@ ggsave(sprintf("%s_barplot.pdf", prefix), p_bar,
        width = 12, height = 5)
 
 # ============================================================
-# visualisation 2: pie charts on map (ggplot + scatterpie)
+# graph 2: pie charts on map 
 # ============================================================
 world <- ne_countries(scale = "medium", returnclass = "sf")
 
