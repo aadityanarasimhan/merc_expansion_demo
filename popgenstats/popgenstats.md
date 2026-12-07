@@ -41,4 +41,6 @@ pixy --stats pi dxy fst watterson_theta tajima_d \
      --output_prefix merc_chrom_${SLURM_ARRAY_TASK_ID}
 ```
 
+This generates several output files with fst, tajima's d, pi and dxy data.
+
 All these jobs were run as SLURM array jobs per chromosome. All plotting was done in an [Rscript](ms_figs.R) and we provide the resulting pdfs that are in the paper. 
