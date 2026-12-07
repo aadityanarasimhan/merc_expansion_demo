@@ -1,5 +1,3 @@
-setwd("~/Desktop/pd_data_analysis/popgen_ecorama/demog/dxy_div/")
-
 library(tidyverse)
 library(geodist)
 library(patchwork)
