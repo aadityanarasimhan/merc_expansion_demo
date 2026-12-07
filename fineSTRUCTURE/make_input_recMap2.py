@@ -16,8 +16,7 @@ Algorithm (per chromosome):
      at arbitrary positions with np.interp.
   2. G(snp_{k+1}) - G(snp_k) is the total genetic distance between two
      consecutive SNPs. Dividing by their physical distance gives the
-     average per-bp rate -- identical to the weighted average the original
-     loop computed, but in O(N) vectorized instead of O(N*M).
+     average per-bp rate 
 """
 
 import argparse
@@ -80,7 +79,7 @@ def build_cumulative_map(map_path):
 
 def cumulative_at(edges, cum, positions):
     """Genetic distance from the map start up to each position (vectorized).
-    np.interp clamps outside the map range, which is the sensible behavior
+    np.interp clamps outside the map range,
     for SNPs sitting just outside the mapped span."""
     return np.interp(positions, edges, cum)
 
