@@ -44,4 +44,4 @@ python prep_inputs.py \
 
 Then, we ran cross-validation to test the best model (spatial vs non-spatial) and the best K using an [R script](xval_const.R), which we ran using `Rscript xval_const.R 6 8`. For the best K (2) and model (spatial), we ran `Rscript run_construct.R 2`, using another [script](run_construct.R). 
 
-The cross-validation script produces two figures, one for [the log-likelihood](merc_xval_loglik_vs_K.pdf) and one for the [layer contributions](merc_xval_layer_contributions.pdf), using which we had selected the best model for the main construct run. The final figure for K = 2 is [here](merc_K2_spatial_map.pdf)
+The cross-validation script produces two figures, one for [the log-likelihood](merc_xval_loglik_vs_K.pdf) and one for the [layer contributions](merc_xval_layer_contributions.pdf), using which we had selected the best model for the main construct run. The final figure for K = 2 is [here](merc_K2_spatial_map.pdf). Note that although the best "K" might seem to be higher, the gains in log-likelihood beyond 2 are very small, and layers beyond the first barely contribute to additional variance explained in allele-frequency covariance.
