@@ -69,4 +69,4 @@ ml r-light
 Rscript plot_ld.R
 ```
 
-To visualise patterns of LD decay, we used an [R script][plot_ld.R]
+To visualise patterns of LD decay, we used an [R script](plot_ld.R)
