@@ -1,0 +1,20 @@
+data:
+  input_vcf: '../../variant_calling/ecorama_360ann.vcf.gz' 
+  recomb_maps:
+    chr3: '../../../ecorama_variant_calling/pyrho/pyrho_NC_065572.1_NL_100bp.gmap'
+    chr2: '../../../ecorama_variant_calling/pyrho/pyrho_NC_065571.1_NL_100bp.gmap'
+    chr5: '../../../ecorama_variant_calling/pyrho/pyrho_NC_065574.1_NL_100bp.gmap'
+    chr7: '../../../ecorama_variant_calling/pyrho/pyrho_NC_065576.1_NL_100bp.gmap'
+    chr6: '../../../ecorama_variant_calling/pyrho/pyrho_NC_065575.1_NL_100bp.gmap'
+    chr4: '../../../ecorama_variant_calling/pyrho/pyrho_NC_065573.1_NL_100bp.gmap'
+    chr8: '../../../ecorama_variant_calling/pyrho/pyrho_NC_065577.1_NL_100bp.gmap'
+    chrX: '../../../ecorama_variant_calling/pyrho/pyrho_NC_065570.1_NL_100bp.gmap'
+regions: 
+  chr3: 'NC_065572.1'
+  chr2: 'NC_065571.1'
+  chr5: 'NC_065574.1'
+  chr7: 'NC_065576.1'
+  chr6: 'NC_065575.1'
+  chr4: 'NC_065573.1'
+  chr8: 'NC_065577.1'
+  chrX: 'NC_065570.1'
