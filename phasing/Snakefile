@@ -1,0 +1,113 @@
+configfile: 'config/config.yaml'
+
+chromosomes = ['chrX', \
+'chr2', \
+'chr3', \
+'chr4', \
+'chr5', \
+'chr6', \
+'chr7', \
+'chr8']
+
+'''
+regions = ['ENA\\|OW569312\\|OW569312.1', \
+'ENA\\|OW569313\\|OW569313.1', \
+'ENA\\|OW569314\\|OW569314.1', \
+'ENA\\|OW569315\\|OW569315.1', \
+'ENA\\|OW569316\\|OW569316.1', \
+'ENA\\|OW569317\\|OW569317.1', \
+'ENA\\|OW569318\\|OW569318.1', \
+'ENA\\|OW569319\\|OW569319.1']
+'''
+
+def get_map(wildcards): 
+	'''
+	function to get the recombination map from the wildcard
+	'recomb_maps'
+	'''
+	return config['data']['recomb_maps'][wildcards.chrome]
+
+
+'''
+added this constraint here as otherwise snakmake looks for everything 
+with *.vcf.gz. alternatively you could save stuff with something_{chrome}
+and it should work, if you want to avoid using a constraint
+'''
+wildcard_constraints:
+    chrome="[a-zA-Z0-9]+"
+
+rule all:
+	input:
+		'results/ecorama360_nosing_filt_phased_WAG.vcf.gz'
+
+rule first_filter: 
+	input: 
+		unphased_vcf=config['data']['input_vcf']
+	output:
+		'results/ecorama360_nosing_filt.vcf.gz'
+	log: 
+		'logs/filtering.log'
+	threads: 1
+	resources: 
+		mem_mb_per_cpu = 2000, #in Mb
+		runtime = "180m",
+		slurm_partition = 'cpu'
+	params: 
+		#for filtering
+		fmiss='0.05'
+	benchmark:
+		'benchmarks/filtering.txt'
+	shell: 
+		"""
+		ml bcftools/1.21 
+		bcftools filter -e 'F_MISSING > {params.fmiss}' {input.unphased_vcf} -Ou \
+		| bcftools filter -e 'MAC < 2' -Oz -o {output}
+		bcftools index {output} 
+		"""
+
+rule run_shapeit: 
+	input:
+		filtered_vcf=rules.first_filter.output,
+		map=get_map
+	output:
+		'results/{chrome}.bcf'
+	threads: 1
+	resources: 
+		mem_mb_per_cpu = 20000,
+		runtime = "180m",
+		slurm_partition = 'cpu'
+	params: 
+		#for shapeit5
+		regs=lambda wildcards: config['regions'][wildcards.chrome]
+	log: 
+		'logs/run_shapeit_{chrome}.log'
+	benchmark:
+		'benchmarks/run_shapeit_{chrome}.txt'
+	conda:
+		"envs/phasing.yaml"
+	shell:
+		'''
+		SHAPEIT5_phase_common --input {input.filtered_vcf} --map {input.map} --region {params.regs} --output {output} --output-format bcf --log {log}
+		#bcftools index {output}
+		'''
+
+rule concat_phased: 
+	input:
+		phased_vcf=expand(rules.run_shapeit.output, chrome=chromosomes)
+	output: 
+		'results/ecorama360_nosing_filt_phased_WAG.vcf.gz'
+	threads: 1
+	resources: 
+		mem_mb_per_cpu = 2000,
+		runtime = "120m",
+		slurm_partition = 'cpu'
+	log: 
+		'logs/concat.log'
+	benchmark:
+		'benchmarks/concat.txt'
+	shell:
+		'''
+		ml bcftools/1.21 
+		bcftools concat {input} -Oz -o {output}
+		bcftools index {output}
+		'''
