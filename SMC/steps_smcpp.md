@@ -19,7 +19,7 @@ Our reference genome was called `GCF_937616625.2_ddMerAnnu1.2_genomic.fna.fai`. 
 
 3. Then, we [ran](02_smcEstimate.sh), and generated CSVs with population size trajectories using a [simple bash command](03_plot.sh).
 
-4. Finally, we plotted the results, using our [common metadata file](../admixture/metadata360_fs.csv) using R, see [here](04_final_plot.R). In this script, we also correlated long term Ne estimates with nucleotide diversity ([estimated here](../pixy)), inbreeding coefficients ([see here](../inbreeding)) and genomic proxies of genetic load ([here](../load)).
+4. Finally, we plotted the results, using our [common metadata file](../admixture/metadata360_fs.csv) using R, see [here](04_final_plot.R). In this script, we also correlated long term Ne estimates with nucleotide diversity ([estimated here](../popgenstats)), inbreeding coefficients ([see here](../inbreeding)) and genomic proxies of genetic load ([here](../load)). This graph is [stats_vs_ne.pdf](stats_vs_ne.pdf).
 
 5. SMC population size trajectories were later used to estimate the [genetic map](../recomb)
 
