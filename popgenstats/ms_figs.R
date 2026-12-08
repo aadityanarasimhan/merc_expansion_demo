@@ -266,14 +266,6 @@ ggplot(ibd, aes(dist, fst_re)) +
                                  'central W'='#3D6BB1', 'rear_edge'='#7C3DB1', "between" = "grey80"))
 dev.off()
 
-ggplot(ibd, aes(comparison, fst_re)) + 
-  geom_boxplot(aes(colour = comparison)) +
-  ylab(expression(F[ST]/(1-F[ST]))) +
-  xlab(expression("Comparison level")) +
-  scale_colour_manual(name = 'Comparison', 
-                      values = c('IT_adriatic'='#D05F77', 'central E'='#C8743D', 'leading_edge'='#2F8C6B',
-                                 'central W'='#3D6BB1', 'rear_edge'='#7C3DB1', "between" = "grey80"))
-
 #
 
 # ============================================================
@@ -530,13 +522,3 @@ Anova(m, type = 3)
 summary(lmer(fst_re ~ log(dist) + (1|popA) + (1|popB), data = ibd))
 summary(lmer(fst_re ~ log(dist) + (1|popA) + (1|popB), data = subset(ibd, comparison %in% c("IT_adriatic", "rear_edge"))))
 
-1/(summary(lmer(fst_re ~ log(dist) + (1|popA) + (1|popB), data = ibd))$coef[2,1]*4*base::pi)
-
-ggplot(subset(ibd, comparison %in% c("IT_adriatic", "rear_edge")), aes(dist, fst_re)) + 
-  geom_point(aes(colour = comparison), alpha = 0.6, size = 2) +
-  ylab(expression(F[ST]/(1-F[ST]))) +
-  xlab(expression("Geographic distance (km)")) +
-  scale_x_continuous(breaks=c(0,100,200,300,1000,2000,3000),labels=c("0", "", "", "", "1000", "2000", "3000")) +
-  scale_colour_manual(name = 'Comparison', 
-                      values = c('IT_adriatic'='#D05F77', 'central E'='#C8743D', 'leading_edge'='#2F8C6B',
-                                 'central W'='#3D6BB1', 'rear_edge'='#7C3DB1', "between" = "grey80"))
