@@ -16,7 +16,7 @@ Part of Figure 4 in the main paper is made using `ms_plot.R`.
 
 ## Linkage disequilibrium in windows 
 
-We computed LD in significant windows 
+We computed LD in significant windows, using R.
 
 First, we load the relevant packages, bioclim variables we finally wish to analyze.
 Then, we load the VCF, the GDS (format for R), metadata (same as in [../admixture](../admixture))
@@ -242,7 +242,7 @@ ggsave(file.path(OUT, paste0(TAG, "_ld_local_boxplot.pdf")), pl, width = 5, heig
 
 ## Gene hits for PC1
 
-To look at what genes are in the significant windows (or contain significant WZA_tau hits i.e., snps with Kendall p in genome-wide lowest 1% in significant windows)
+To look at what genes are in the significant windows (or contain significant WZA_tau hits i.e., snps with Kendall p in genome-wide lowest 1% in significant windows). The following script was executed in R.
 
 First, we load the data, which includes 
 
