@@ -1,5 +1,3 @@
-setwd("~/Desktop/pd_data_analysis/popgen_ecorama/load/ml_pol/")
-
 library(geodist)
 library(dplyr)
 library(RColorBrewer)
@@ -15,7 +13,7 @@ metadata <- read.csv("metadata360_fs.csv")[,-c(1)]
 k <- geodist(metadata[,c(9,10)], measure="geodesic")/1000
 colnames(k) <- metadata$sample_name
 rownames(k) <- metadata$sample_name
-#lets take everything relative IL2
+# lets take everything relative Rhodes, GR
 metadata$dist_from_ref <- k["P20_F1",]
 
 #set theme
@@ -113,9 +111,6 @@ d$burden_hi    <- d$hi_der   / d$Syn_der
 
 fas <- read.csv("../froh_as/fas.csv")
 colnames(fas) <- c("population", "f_as")
-#funiw <- read.csv("../froh_as/funiw.csv")
-#colnames(funiw) <- c("sample_name", "funiw")
-#d <- merge(d, funiw, by = "sample_name")
 pinpis <- read.csv("summary_div_stats_pinpis.csv")
 
 d_pop <- d %>%
@@ -123,7 +118,6 @@ d_pop <- d %>%
   summarise(fs_lv5 = unique(fs_lv5), 
             total_hi = mean(total_hi), 
             realised_hi = mean(realised_hi), 
-            #funiw = mean(funiw),
             het = mean(F),
             lat = mean(lat), 
             lon = mean(lon), 
@@ -150,6 +144,7 @@ ggplot(d_pop, aes(f_as, realised_hi)) + geom_point(aes(colour = as.character(fs_
   theme(legend.position="none")
 dev.off()
 
+# these aren't significant
 pdf("ms_fig3_pinpis.pdf", height=5, width=9)
 ggplot(d_pop, aes(lat, piNpiS)) + geom_point(aes(colour = as.character(fs_lv5))) +
   scale_color_manual(values=cols) + 
