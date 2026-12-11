@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """
-Prepare Kendall tau-b output for WZA: add CHR (linkage-group label),
-window label (fixed bp windows within chromosome) and cumulative position.
+Prepare Kendall tau-b output for WZA: add CHR, 
+window label (fixed bp windows within chromosome) 
+and cumulative position.
 
 Input  : CHROM POS av.maf kendall_tau kendall_p   (TSV from kendall_gea.py)
 Output : same columns + CHR, window, POS.cum      (CSV)
