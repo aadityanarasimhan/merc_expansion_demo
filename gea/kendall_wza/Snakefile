@@ -147,8 +147,8 @@ rule merge_AC:
 rule kendall_gea:
 	'''
 	vectorised Kendall tau-b between per-population allele frequency and each
-	covariate (rows of the BayPass covariate file); one job for all variables,
-	since the SNP pairwise-sign matrix is shared. also computes av.maf once.
+	covariate (rows of the BayPass covariate file); one job for all variables. 
+	also computes av.maf for WZA.
 	'''
 	input:
 		geno=rules.merge_AC.output,
