@@ -1,0 +1,3 @@
+data:
+  sample_file: 'samples_pops36'
+  input_vcf: '../../variant_calling/ecorama_360ann.vcf.gz'
