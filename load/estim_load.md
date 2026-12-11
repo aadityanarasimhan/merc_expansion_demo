@@ -32,8 +32,8 @@ ml vcftools
 vcftools --gzvcf  ecorama_cds_pol_ann.vcf.gz --het --out ecorama_cds_pol_ann
 
 ```
-
 where `pol_vcfs` was a text file with the names of the polarised vcfs
+and resulting heterozygosities are [ecorama_cds_pol_ann.het](ecorama_cds_pol_ann.het)
 
 ```
 ../polarise/out_est/chrom_1_polarised.vcf.gz
@@ -145,3 +145,12 @@ rm counts_body.txt samples.txt
 echo "wrote $OUT"
 ```
 
+and we provide the final output, [genload_counts.txt](genload_counts.txt). 
+
+## Plotting
+
+Using [ms_plot.R](ms_plot.R), we plot:
+
+1. estimates of load vs latitude: [ms_fig3_loadplots.pdf](ms_fig3_loadplots.pdf)
+2. inbreeding coefficients (see [../inbreeding/fas.md](../inbreeding/fas.md)) vs load and latitude
+3. piN/piS (see [../piNpiS/piNpiS.md](../piNpiS/piNpiS.md)) vs load and latitude (note that none of these are significant). 
