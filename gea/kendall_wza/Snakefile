@@ -1,0 +1,258 @@
+configfile: 'config/config.yaml'
+
+splitter = {}
+with open('samples_pops36', "rt") as file:
+    for line in file: 
+        pop = line.split()[1]
+        if pop in splitter.keys():
+            splitter[pop].append(line.split()[0])
+        else: 
+            splitter[pop] = []
+
+pop_names=list(splitter.keys())
+
+with open('pop_names_order', 'w') as file:
+	file.write(str("\n".join(pop_names)))
+
+# decide which bioclim vars you want to use
+#bioclim_vars=["1","2","3","4","5","6","7","8","9","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27"]
+# bioclim 1-19, then pc1-3 of these in 20-22, mediterranean (1) or not (0) in 23, then 24-27 is LPF LPM LDF LDM
+bioclim_vars=["2","3","4","7","8","12","13","16","19","20","21","22","23","24"]
+# currently only using the above 3
+
+rule all:
+	input:
+		expand('results/kendall/ecorama_36pops_kendall_bio{var}_manhattan.pdf', var=bioclim_vars)
+
+rule split_samples:
+	'''
+	for gea, we need to assign to populations based on something. 
+	feed this rule a samples file with sample id and pop id and it will 
+	split samples by pop. will work with anything
+	'''
+	input: 
+		sample_file=config['data']['sample_file'] 
+	output:
+		'results/{pops}.samples'
+	threads: 1
+	resources: 
+		mem_mb_per_cpu = 200, #in Mb
+		runtime = "10m", 
+		slurm_partition = 'cpu'
+	shell:
+		"""
+		ml python
+		python splitter.py -sf {input.sample_file} -o samples
+		"""
+
+rule filter_vcf: 
+	input: 
+		vcf=config['data']['input_vcf']
+	output:
+		'results/ecorama360_fmiss0.05_maf0.05.vcf.gz'
+	log: 
+		'logs/filter_vcf.log'
+	threads: 1
+	resources: 
+		mem_mb_per_cpu = 2000, #in Mb
+		runtime = "90m", 
+		slurm_partition = 'cpu'
+	params: 
+		#for filtering
+		fmiss='0.05',
+		maf='0.05'
+	benchmark:
+		'benchmarks/filter_vcf.txt'
+	shell: 
+		"""
+		ml bcftools/1.21
+		bcftools filter -e 'F_MISSING > {params.fmiss}' {input.vcf} \
+		| bcftools filter -e 'MAF < {params.maf}' -Oz -o {output}
+		bcftools index {output}
+		bcftools query -f '%CHROM\t%POS' {output} > results/marker_bp_positions.txt
+		"""
+
+rule split_vcf: 
+	'''
+	splitting the vcf files by pop and filling tags to get AC
+	'''
+	input: 
+		pops=rules.split_samples.output,
+		vcf=rules.filter_vcf.output
+	output:
+		'results/{pops}.vcf.gz'
+	log: 
+		'logs/split_vcf_{pops}.log'
+	threads: 1
+	resources: 
+		mem_mb_per_cpu = 2000, #in Mb
+		runtime = "60m", 
+		slurm_partition = 'cpu'
+	benchmark:
+		'benchmarks/split_vcf_{pops}.txt'
+	shell: 
+		"""
+		ml bcftools/1.21 
+		ml samtools
+		ml htslib
+		bcftools view -S {input.pops} {input.vcf} \
+		| bcftools +fill-tags -Oz -o {output} -- -t AN,AC,AF
+		"""
+
+rule get_AC: 
+	'''
+	make files with AC per site; pop specific
+	'''
+	input: 
+		vcf=rules.split_vcf.output
+	output:
+		'results/{pops}.genotypefile'
+	log: 
+		'logs/get_AC_{pops}.log'
+	threads: 1
+	resources: 
+		mem_mb_per_cpu = 2000, #in Mb
+		runtime = "60m", 
+		slurm_partition = 'cpu'
+	benchmark:
+		'benchmarks/get_AC_{pops}.txt'
+	shell: 
+		"""
+		ml bcftools/1.21
+		ml python
+		bcftools query -f '%CHROM\t%POS\t%REF\t%ALT\t%INFO/AC\t%INFO/AN\n' {input.vcf} \
+		| python make_geno_file.py -o {output} 
+		"""
+
+rule merge_AC: 
+	input: 
+		f=expand(rules.get_AC.output, pops=pop_names)
+	output:
+		'results/ecorama360_'+str(len(pop_names))+'pops_fmiss0.05_maf0.05.genotypefile'
+	log: 
+		'logs/merge_AC.log'
+	benchmark:
+		'benchmarks/merge_AC.txt'
+	threads: 1
+	resources: 
+		mem_mb_per_cpu = 2000, #in Mb
+		runtime = "30m",
+		slurm_partition = 'cpu'
+	shell: 
+		"""
+		paste -d " " {input.f} > {output}
+		echo {input.f}
+		"""
+
+rule kendall_gea:
+	'''
+	vectorised Kendall tau-b between per-population allele frequency and each
+	covariate (rows of the BayPass covariate file); one job for all variables,
+	since the SNP pairwise-sign matrix is shared. also computes av.maf once.
+	'''
+	input:
+		geno=rules.merge_AC.output,
+		pop_order='pop_names_order',
+		covariates='36pops_covariates+PCs+leaky'
+	output:
+		expand('results/kendall/ecorama_36pops_kendall_bio{var}.tsv', var=bioclim_vars)
+	log:
+		'logs/kendall_gea.log'
+	params:
+		vars=' '.join(bioclim_vars),
+		outprefix='results/kendall/ecorama_36pops_kendall',
+		chunk=50000
+	threads: 1
+	resources:
+		mem_mb_per_cpu = 4000, #in Mb
+		runtime = "20m",
+		slurm_partition = 'cpu'
+	benchmark:
+		'benchmarks/kendall_gea.txt'
+	conda:
+		'/work/FAC/FBM/DEE/jpannell/mercphyl/aaditya/gea_tests/36pops_fmis0.05_maf0.01_gea/.snakemake/conda/6bcc7b408b7dae3084e1279146d29dcf_'
+	shell:
+		"""
+		python3 kendall_gea.py --geno {input.geno} --positions results/marker_bp_positions.txt \
+		--pop_order {input.pop_order} --covariates {input.covariates} \
+		--vars {params.vars} --outprefix {params.outprefix} \
+		--chunk {params.chunk} > {log} 2>&1
+		"""
+
+rule make_kendall_csv:
+	'''
+	add CHR, window label and POS.cum to the Kendall output for WZA
+	'''
+	input:
+		'results/kendall/ecorama_36pops_kendall_bio{var}.tsv'
+	output:
+		'results/kendall/ecorama_36pops_kendall_bio{var}_gea.csv'
+	log:
+		'logs/make_kendall_csv_bio{var}.log'
+	params:
+		window=25000 # window size for WZA
+	threads: 1
+	resources:
+		mem_mb_per_cpu = 4000, #in Mb
+		runtime = "30m",
+		slurm_partition = 'cpu'
+	benchmark:
+		'benchmarks/make_kendall_csv_bio{var}.txt'
+	conda:
+		'/work/FAC/FBM/DEE/jpannell/mercphyl/aaditya/gea_tests/36pops_fmis0.05_maf0.01_gea/.snakemake/conda/6bcc7b408b7dae3084e1279146d29dcf_'
+	shell:
+		"""
+		python3 make_kendall_csv.py --input {input} --window {params.window} \
+		--output {output} > {log} 2>&1
+		"""
+
+rule do_wza: 
+	'''
+	do wza with the Kendall csv files; summary stat is a p-value,
+	so --large_i_small_p is NOT used (small p = strong signal)
+	'''
+	input: 
+		dat=rules.make_kendall_csv.output
+	output:
+		'results/kendall/ecorama_36pops_kendall_bio{var}_wza.csv' 
+	log: 
+		'logs/do_wza{var}.log'
+	threads: 1
+	resources: 
+		mem_mb_per_cpu = 2000, #in Mb
+		runtime = "20m", 
+		slurm_partition = 'cpu'
+	benchmark:
+		'benchmarks/do_wza{var}.txt'
+	conda:
+		'/work/FAC/FBM/DEE/jpannell/mercphyl/aaditya/gea_tests/36pops_fmis0.05_maf0.01_gea/.snakemake/conda/6bcc7b408b7dae3084e1279146d29dcf_'
+	shell: 
+		"""
+		python3 general_WZA_script.py --correlations {input.dat} --summary_stat kendall_p \
+		--window window --MAF av.maf --output {output} --sep "," \
+		--retain CHR av.maf POS POS.cum > {log} 2>&1
+		"""
+
+rule plot_gea_res:
+	'''
+	manhattan plot of WZA window results (Kendall tau-b)
+	'''
+	input: 
+		wza_out=rules.do_wza.output
+	output:
+		'results/kendall/ecorama_36pops_kendall_bio{var}_manhattan.pdf' 
+	log: 
+		'logs/plot_gea_res_bio{var}.log'
+	threads: 1
+	resources: 
+		mem_mb_per_cpu = 1000, #in Mb
+		runtime = "10m", 
+		slurm_partition = 'cpu'
+	benchmark:
+		'benchmarks/plot_gea_res_bio{var}.txt'
+	shell: 
+		"""
+		ml r-light/4.5.2
+		Rscript plot_gea_manh.R --covariate {wildcards.var} \
+		--wzafile {input.wza_out} --output {output} > {log} 2>&1
+		"""
