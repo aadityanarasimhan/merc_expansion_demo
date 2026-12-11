@@ -152,5 +152,5 @@ and we provide the final output, [genload_counts.txt](genload_counts.txt).
 Using [ms_plot.R](ms_plot.R), we plot:
 
 1. estimates of load vs latitude: [ms_fig3_loadplots.pdf](ms_fig3_loadplots.pdf)
-2. inbreeding coefficients (see [../inbreeding/fas.md](../inbreeding/fas.md)) vs load and latitude
-3. piN/piS (see [../piNpiS/piNpiS.md](../piNpiS/piNpiS.md)) vs load and latitude (note that none of these are significant). 
+2. inbreeding coefficients (see [../inbreeding/fas.md](../inbreeding/fas.md)) vs load and latitude: [ms_fig3_fas.pdf](ms_fig3_fas.pdf)
+3. piN/piS (see [../piNpiS/piNpiS.md](../piNpiS/piNpiS.md)) vs load and latitude (note that none of these are significant): [ms_fig3_pinpis.pdf](ms_fig3_pinpis.pdf) 
