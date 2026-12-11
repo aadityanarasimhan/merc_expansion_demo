@@ -7,7 +7,7 @@ Inputs
   --geno        BayPass genotype file: one row per SNP, two allele-count
                 columns per population (space separated), populations in
                 pop_names_order
-  --positions   CHROM<TAB>POS, row-aligned with the genotype file
+  --positions   CHROM<TAB>POS, row-aligned with genotype file
   --pop_order   population names, one per line (genotype column order)
   --covariates  BayPass covariate file: one row per covariable, one column
                 per population (same order as the genotype file)
